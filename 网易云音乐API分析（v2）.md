@@ -12,7 +12,9 @@
 下面列出的所有参数均为明文参数，实际提交需要进行加密，详见最下方第 7 条目
 
 ### 2. 搜索
-`POST http://music.163.com/weapi/cloudsearch/get/web?csrf_token=`  
+`POST http://music.163.com/weapi/search/pc`  
+ > 新方案 `POST http://music.163.com/weapi/cloudsearch/get/web?csrf_token=` 返回的结构不一样  
+
 #### 明文参数
 __s__: 关键字  
 
