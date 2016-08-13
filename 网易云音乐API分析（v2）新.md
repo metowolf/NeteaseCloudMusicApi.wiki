@@ -426,10 +426,10 @@ object(stdClass)#14 (3) {
 ```
 
 ### 5. 单曲信息
-`POST http://music.163.com/weapi/v1/song/detail`
+`POST http://music.163.com/weapi/v3/song/detail`
 
 #### 参数
- __ids__: 歌曲 ID，数组形式，可为多个  
+ __c__: Json 格式字符串，格式如：`[{"id":3377030}]`  
  __csrf_token__: 非关键操作，值可为空  
 
 #### 返回数据
