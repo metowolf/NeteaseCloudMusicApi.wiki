@@ -1,5 +1,5 @@
 ### 0. 状态
-第一版 API 目前只使用在外链播放器上。  
+本 API 目前只使用在外链播放器上。  
 该 API 已经开始逐渐淘汰，目前已经无法正常解析非中英语种曲目。
 
 ### 1. 总览
@@ -60,8 +60,7 @@ __dfsId__: 每个歌曲的不同音质都有自己一个独立的 ID，在后续
 __encrypted__: 对 dfsId 的加密校验码，其算法如下
 
 ```php
-function get_hd_mp3_url($id){
-    if($id==null)return null;
+function get_encrypted($id){
     $byte1[]=$this->Str2Arr('3go8&$8*3*3h0k(2)2');
     $byte2[]=$this->Str2Arr($id);
     $magic=$byte1[0];
