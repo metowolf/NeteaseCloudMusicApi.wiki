@@ -31,87 +31,87 @@
 
 #### 返回数据
 ```
-object(stdClass)#224 (2) {
-  ["result"] => object(stdClass)#223 (2) {
-    ["songs"] => array(30) {
-      [0] => object(stdClass)#7 (30) {
-        ["rtUrls"] => array(0) {
-        }
-        ["ar"] => array(1) {
-          [0] => object(stdClass)#6 (2) {
-            ["id"] => int(46487)
-            ["name"] => string(5) "Adele"
-          }
-        }
-        ["al"] => object(stdClass)#5 (4) {
-          ["id"] => int(3377030)
-          ["name"] => string(5) "Hello"
-          ["pic_str"] => string(16) "3388694837506899"
-          ["pic"] => int(3388694837506899)
-        }
-        ["st"] => int(0)
-        ["cd"] => string(0) ""
-        ["no"] => int(1)
-        ["ftype"] => int(0)
-        ["rtype"] => int(0)
-        ["rurl"] => NULL
-        ["t"] => int(0)
-        ["v"] => int(11)
-        ["a"] => NULL
-        ["m"] => object(stdClass)#9 (4) {
-          ["br"] => int(160000)
-          ["fid"] => int(3294136840472685)
-          ["size"] => int(5911554)
-          ["vd"] => float(-2.95)
-        }
-        ["pst"] => int(0)
-        ["alia"] => array(0) {
-        }
-        ["pop"] => float(100)
-        ["rt"] => NULL
-        ["mst"] => int(9)
-        ["cp"] => int(390012)
-        ["mv"] => int(501053)
-        ["cf"] => string(0) ""
-        ["dt"] => int(295502)
-        ["h"] => object(stdClass)#8 (4) {
-          ["br"] => int(320000)
-          ["fid"] => int(3294136840472684)
-          ["size"] => int(11823063)
-          ["vd"] => float(-3.39)
-        }
-        ["l"] => object(stdClass)#10 (4) {
-          ["br"] => int(96000)
-          ["fid"] => int(3294136840472686)
-          ["size"] => int(3546950)
-          ["vd"] => float(-2.97)
-        }
-        ["crbt"] => NULL
-        ["rtUrl"] => NULL
-        ["fee"] => int(0)
-        ["name"] => string(5) "Hello"
-        ["id"] => int(35847388)
-        ["privilege"] => object(stdClass)#11 (13) {
-          ["id"] => int(35847388)
-          ["fee"] => int(0)
-          ["payed"] => int(0)
-          ["st"] => int(0)
-          ["pl"] => int(320000)
-          ["dl"] => int(320000)
-          ["sp"] => int(7)
-          ["cp"] => int(1)
-          ["subp"] => int(1)
-          ["cs"] => bool(false)
-          ["maxbr"] => int(999000)
-          ["fl"] => int(320000)
-          ["toast"] => bool(false)
-        }
-      }
-      ...
-    }
-    ["songCount"] => int(9999)
-  }
-  ["code"] => int(200)
+{
+    "result": {
+        "songs": [
+            {
+                "rtUrls": [],
+                "ar": [
+                    {
+                        "id": 46487,
+                        "name": "Adele"
+                    }
+                ],
+                "al": {
+                    "id": 3377030,
+                    "name": "Hello",
+                    "pic_str": "3388694837506899",
+                    "pic": 3388694837506899
+                },
+                "st": 0,
+                "a": null,
+                "m": {
+                    "br": 160000,
+                    "fid": 3294136840472685,
+                    "size": 5911554,
+                    "vd": -2.95
+                },
+                "no": 1,
+                "cd": "",
+                "fee": 0,
+                "mst": 9,
+                "cp": 390012,
+                "mv": 501053,
+                "cf": "",
+                "dt": 295502,
+                "h": {
+                    "br": 320000,
+                    "fid": 3294136840472684,
+                    "size": 11823063,
+                    "vd": -3.39
+                },
+                "l": {
+                    "br": 96000,
+                    "fid": 3294136840472686,
+                    "size": 3546950,
+                    "vd": -2.97
+                },
+                "ftype": 0,
+                "rtype": 0,
+                "rurl": null,
+                "t": 0,
+                "djId": 0,
+                "crbt": null,
+                "rtUrl": null,
+                "pst": 0,
+                "alia": [],
+                "pop": 100,
+                "rt": null,
+                "v": 11,
+                "name": "Hello",
+                "id": 35847388,
+                "privilege": {
+                    "id": 35847388,
+                    "fee": 0,
+                    "payed": 0,
+                    "st": 0,
+                    "pl": 320000,
+                    "dl": 320000,
+                    "sp": 7,
+                    "cp": 1,
+                    "subp": 1,
+                    "cs": false,
+                    "maxbr": 999000,
+                    "fl": 320000,
+                    "toast": false,
+                    "flag": 0
+                }
+            },
+            ...
+        ],
+        "songCount": 9999
+    },
+    "code": 200
 }
 ```
 
@@ -124,153 +124,151 @@ object(stdClass)#224 (2) {
 
 #### 返回数据
 ```
-object(stdClass)#12 (3) {
-  ["songs"] => array(1) {
-    [0] => object(stdClass)#7 (30) {
-      ["rtUrls"] => array(0) {
-      }
-      ["ar"] => array(1) {
-        [0] => object(stdClass)#6 (2) {
-          ["id"] => int(46487)
-          ["name"] => string(5) "Adele"
+{
+    "songs": [
+        {
+            "rtUrls": [],
+            "ar": [
+                {
+                    "id": 46487,
+                    "name": "Adele"
+                }
+            ],
+            "al": {
+                "id": 3377030,
+                "name": "Hello",
+                "pic_str": "3388694837506899",
+                "pic": 3388694837506899
+            },
+            "st": 0,
+            "no": 1,
+            "a": null,
+            "m": {
+                "br": 160000,
+                "fid": 3294136840472685,
+                "size": 5911554,
+                "vd": -2.95
+            },
+            "rtUrl": null,
+            "alia": [],
+            "pop": 100,
+            "rt": null,
+            "mst": 9,
+            "cp": 390012,
+            "mv": 501053,
+            "cf": "",
+            "dt": 295502,
+            "h": {
+                "br": 320000,
+                "fid": 3294136840472684,
+                "size": 11823063,
+                "vd": -3.39
+            },
+            "l": {
+                "br": 96000,
+                "fid": 3294136840472686,
+                "size": 3546950,
+                "vd": -2.97
+            },
+            "pst": 0,
+            "crbt": null,
+            "ftype": 0,
+            "rtype": 0,
+            "rurl": null,
+            "t": 0,
+            "djId": 0,
+            "v": 11,
+            "cd": "",
+            "fee": 0,
+            "name": "Hello",
+            "id": 35847388,
+            "privilege": {
+                "id": 35847388,
+                "fee": 0,
+                "payed": 0,
+                "st": 0,
+                "pl": 320000,
+                "dl": 320000,
+                "sp": 7,
+                "cp": 1,
+                "subp": 1,
+                "cs": false,
+                "maxbr": 999000,
+                "fl": 320000,
+                "toast": false,
+                "flag": 0
+            }
         }
-      }
-      ["al"] => object(stdClass)#5 (4) {
-        ["id"] => int(3377030)
-        ["name"] => string(5) "Hello"
-        ["pic_str"] => string(16) "3388694837506899"
-        ["pic"] => int(3388694837506899)
-      }
-      ["st"] => int(0)
-      ["a"] => NULL
-      ["m"] => object(stdClass)#9 (4) {
-        ["br"] => int(160000)
-        ["fid"] => int(3294136840472685)
-        ["size"] => int(5911554)
-        ["vd"] => float(-2.95)
-      }
-      ["no"] => int(1)
-      ["v"] => int(11)
-      ["t"] => int(0)
-      ["cd"] => string(0) ""
-      ["fee"] => int(0)
-      ["ftype"] => int(0)
-      ["rtype"] => int(0)
-      ["rurl"] => NULL
-      ["pst"] => int(0)
-      ["alia"] => array(0) {
-      }
-      ["pop"] => float(100)
-      ["rt"] => NULL
-      ["mst"] => int(9)
-      ["cp"] => int(390012)
-      ["mv"] => int(501053)
-      ["cf"] => string(0) ""
-      ["dt"] => int(295502)
-      ["h"] => object(stdClass)#8 (4) {
-        ["br"] => int(320000)
-        ["fid"] => int(3294136840472684)
-        ["size"] => int(11823063)
-        ["vd"] => float(-3.39)
-      }
-      ["l"] => object(stdClass)#10 (4) {
-        ["br"] => int(96000)
-        ["fid"] => int(3294136840472686)
-        ["size"] => int(3546950)
-        ["vd"] => float(-2.97)
-      }
-      ["crbt"] => NULL
-      ["rtUrl"] => NULL
-      ["name"] => string(5) "Hello"
-      ["id"] => int(35847388)
-      ["privilege"] => object(stdClass)#11 (13) {
-        ["id"] => int(35847388)
-        ["fee"] => int(0)
-        ["payed"] => int(0)
-        ["st"] => int(0)
-        ["pl"] => int(320000)
-        ["dl"] => int(320000)
-        ["sp"] => int(7)
-        ["cp"] => int(1)
-        ["subp"] => int(1)
-        ["cs"] => bool(false)
-        ["maxbr"] => int(999000)
-        ["fl"] => int(320000)
-        ["toast"] => bool(false)
-      }
-    }
-  }
-  ["code"] => int(200)
-  ["album"] => object(stdClass)#13 (24) {
-    ["songs"] => array(0) {
-    }
-    ["paid"] => bool(false)
-    ["onSale"] => bool(false)
-    ["status"] => int(0)
-    ["alias"] => array(0) {
-    }
-    ["picId"] => int(3388694837506899)
-    ["company"] => string(13) "XL Recordings"
-    ["picUrl"] => string(69) "http://p3.music.126.net/br3IrdCvT7-GjCyUVNONiA==/3388694837506899.jpg"
-    ["briefDesc"] => NULL
-    ["publishTime"] => int(1445529600007)
-    ["artist"] => object(stdClass)#14 (12) {
-      ["img1v1Id"] => int(0)
-      ["musicSize"] => int(279)
-      ["alias"] => array(1) {
-        [0] => string(24) "Adele Laurie Blue Adkins"
-      }
-      ["picId"] => int(3263350518850889)
-      ["trans"] => string(9) "阿黛尔"
-      ["picUrl"] => string(69) "http://p3.music.126.net/_cSzHw9F-Nkgy9gb2QPI_A==/3263350518850889.jpg"
-      ["briefDesc"] => string(0) ""
-      ["albumSize"] => int(28)
-      ["img1v1Url"] => string(69) "http://p3.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg"
-      ["name"] => string(5) "Adele"
-      ["id"] => int(46487)
-      ["transNames"] => array(1) {
-        [0] => string(9) "阿黛尔"
-      }
-    }
-    ["artists"] => array(1) {
-      [0] => object(stdClass)#15 (11) {
-        ["img1v1Id"] => int(0)
-        ["musicSize"] => int(0)
-        ["alias"] => array(0) {
+    ],
+    "code": 200,
+    "album": {
+        "songs": [],
+        "paid": false,
+        "onSale": false,
+        "status": 0,
+        "copyrightId": 390012,
+        "alias": [],
+        "picId": 3388694837506899,
+        "publishTime": 1445529600007,
+        "company": "XL Recordings",
+        "briefDesc": null,
+        "tags": "",
+        "blurPicUrl": "http://p1.music.126.net/br3IrdCvT7-GjCyUVNONiA==/3388694837506899.jpg",
+        "companyId": 0,
+        "pic": 3388694837506899,
+        "artists": [
+            {
+                "img1v1Id": 0,
+                "alias": [],
+                "picId": 0,
+                "briefDesc": "",
+                "albumSize": 0,
+                "img1v1Url": "http://p1.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+                "trans": "",
+                "musicSize": 0,
+                "picUrl": "",
+                "name": "Adele",
+                "id": 46487
+            }
+        ],
+        "artist": {
+            "img1v1Id": 0,
+            "alias": [
+                "Adele Laurie Blue Adkins"
+            ],
+            "picId": 3263350518850889,
+            "briefDesc": "",
+            "albumSize": 27,
+            "img1v1Url": "http://p1.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "trans": "阿黛尔",
+            "musicSize": 286,
+            "picUrl": "http://p1.music.126.net/_cSzHw9F-Nkgy9gb2QPI_A==/3263350518850889.jpg",
+            "name": "Adele",
+            "id": 46487,
+            "transNames": [
+                "阿黛尔"
+            ]
+        },
+        "picUrl": "http://p1.music.126.net/br3IrdCvT7-GjCyUVNONiA==/3388694837506899.jpg",
+        "description": "Adele新专辑《25》首发单曲《Hello》于2015年10月23日发行。",
+        "subType": "录音室版",
+        "commentThreadId": "R_AL_3_3377030",
+        "name": "Hello",
+        "id": 3377030,
+        "type": "EP/Single",
+        "size": 1,
+        "info": {
+            "latestLikedUsers": null,
+            "liked": false,
+            "comments": null,
+            "resourceType": 3,
+            "resourceId": 3377030,
+            "likedCount": 0,
+            "commentCount": 1007,
+            "shareCount": 436,
+            "threadId": "R_AL_3_3377030"
         }
-        ["picId"] => int(0)
-        ["trans"] => string(0) ""
-        ["picUrl"] => string(0) ""
-        ["briefDesc"] => string(0) ""
-        ["albumSize"] => int(0)
-        ["img1v1Url"] => string(69) "http://p4.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg"
-        ["name"] => string(5) "Adele"
-        ["id"] => int(46487)
-      }
     }
-    ["blurPicUrl"] => string(69) "http://p3.music.126.net/br3IrdCvT7-GjCyUVNONiA==/3388694837506899.jpg"
-    ["companyId"] => int(0)
-    ["pic"] => int(3388694837506899)
-    ["description"] => string(74) "Adele新专辑《25》首发单曲《Hello》于2015年10月23日发行。"
-    ["tags"] => string(0) ""
-    ["copyrightId"] => int(390012)
-    ["commentThreadId"] => string(14) "R_AL_3_3377030"
-    ["name"] => string(5) "Hello"
-    ["id"] => int(3377030)
-    ["type"] => string(9) "EP/Single"
-    ["size"] => int(1)
-    ["info"] => object(stdClass)#16 (9) {
-      ["latestLikedUsers"] => NULL
-      ["liked"] => bool(false)
-      ["comments"] => NULL
-      ["resourceType"] => int(3)
-      ["resourceId"] => int(3377030)
-      ["shareCount"] => int(413)
-      ["commentCount"] => int(990)
-      ["threadId"] => string(14) "R_AL_3_3377030"
-      ["likedCount"] => int(0)
-    }
-  }
 }
 ```
 
@@ -283,145 +281,160 @@ object(stdClass)#12 (3) {
 
 #### 返回数据
 ```
-object(stdClass)#14 (3) {
-  ["playlist"] => object(stdClass)#7 (27) {
-    ["subscribers"] => array(0) {
-    }
-    ["subscribed"] => bool(false)
-    ["creator"] => object(stdClass)#6 (24) {
-      ["vipType"] => int(0)
-      ["backgroundImgId"] => int(3441471400879005)
-      ["avatarImgId"] => int(3427177752657109)
-      ["userId"] => int(76696522)
-      ["remarkName"] => NULL
-      ["mutual"] => bool(false)
-      ["djStatus"] => int(0)
-      ["nickname"] => string(11) "ZAYN-MALIK-"
-      ["avatarUrl"] => string(69) "http://p3.music.126.net/YjMiwnpbTMBvW7VEH_sk3Q==/3427177752657109.jpg"
-      ["expertTags"] => NULL
-      ["accountStatus"] => int(0)
-      ["authStatus"] => int(0)
-      ["detailDescription"] => string(0) ""
-      ["followed"] => bool(false)
-      ["province"] => int(1000000)
-      ["defaultAvatar"] => bool(false)
-      ["gender"] => int(2)
-      ["birthday"] => int(1020441600000)
-      ["city"] => int(1007700)
-      ["backgroundUrl"] => string(69) "http://p1.music.126.net/AzJdp8YtwCvKNCDnQ2Yu4g==/3441471400879005.jpg"
-      ["userType"] => int(0)
-      ["description"] => string(0) ""
-      ["signature"] => string(34) "爱1D,Zayn,Westlife,Shane,Troye..."
-      ["authority"] => int(0)
-    }
-    ["tracks"] => array(1) {
-      [0] => object(stdClass)#5 (29) {
-        ["rtUrls"] => array(0) {
+{
+    "playlist": {
+        "subscribers": [],
+        "subscribed": false,
+        "creator": {
+            "signature": "爱1D,Zayn,Westlife,Shane,Troye,IU，比伯，断眉…（同时也是个二次元的隐宅哟～）本质欧美粉…",
+            "authority": 0,
+            "defaultAvatar": false,
+            "avatarImgId": 18619129905085787,
+            "province": 1000000,
+            "authStatus": 0,
+            "followed": false,
+            "avatarUrl": "http://p4.music.126.net/2r_UtxkTrllDY0d7BUwkWg==/18619129905085787.jpg",
+            "accountStatus": 0,
+            "gender": 2,
+            "city": 1007700,
+            "birthday": 1020441600000,
+            "userId": 76696522,
+            "userType": 0,
+            "nickname": "ZAYN-MALIK-",
+            "description": "",
+            "detailDescription": "",
+            "backgroundImgId": 2946691222527501,
+            "backgroundUrl": "http://p1.music.126.net/CMOcuWJIWBKDuIIcfv6myg==/2946691222527501.jpg",
+            "mutual": false,
+            "expertTags": null,
+            "djStatus": 0,
+            "vipType": 0,
+            "remarkName": null
+        },
+        "tracks": [
+            {
+                "name": "Hello",
+                "id": 35847388,
+                "pst": 0,
+                "t": 0,
+                "ar": [
+                    {
+                        "id": 46487,
+                        "name": "Adele"
+                    }
+                ],
+                "alia": [],
+                "pop": 100,
+                "st": 0,
+                "rt": null,
+                "fee": 0,
+                "v": 11,
+                "crbt": null,
+                "cf": "",
+                "al": {
+                    "id": 3377030,
+                    "name": "Hello",
+                    "pic_str": "3388694837506899",
+                    "pic": 3388694837506899
+                },
+                "dt": 295502,
+                "h": {
+                    "br": 320000,
+                    "fid": 3294136840472684,
+                    "size": 11823063,
+                    "vd": -3.39
+                },
+                "m": {
+                    "br": 160000,
+                    "fid": 3294136840472685,
+                    "size": 5911554,
+                    "vd": -2.95
+                },
+                "l": {
+                    "br": 96000,
+                    "fid": 3294136840472686,
+                    "size": 3546950,
+                    "vd": -2.97
+                },
+                "a": null,
+                "cd": "",
+                "no": 1,
+                "rtUrl": null,
+                "ftype": 0,
+                "rtUrls": [],
+                "mst": 9,
+                "cp": 390012,
+                "mv": 501053,
+                "rtype": 0,
+                "rurl": null,
+                "privilege": {
+                    "id": 35847388,
+                    "fee": 0,
+                    "payed": 0,
+                    "st": 0,
+                    "pl": 320000,
+                    "dl": 320000,
+                    "sp": 7,
+                    "cp": 1,
+                    "subp": 1,
+                    "cs": false,
+                    "maxbr": 999000,
+                    "fl": 320000,
+                    "pc": null,
+                    "toast": false,
+                    "flag": 0
+                }
+            }
+        ],
+        "trackIds": [
+            {
+                "id": 35847388,
+                "v": 12
+            }
+        ],
+        "description": null,
+        "tags": [],
+        "privacy": 0,
+        "newImported": false,
+        "userId": 76696522,
+        "createTime": 1446884412646,
+        "trackCount": 1,
+        "specialType": 0,
+        "updateTime": 1446884413425,
+        "commentThreadId": "A_PL_0_124394335",
+        "trackUpdateTime": 1467984278182,
+        "coverImgId": 3388694837506899,
+        "highQuality": false,
+        "playCount": 10,
+        "status": 10,
+        "cloudTrackCount": 0,
+        "subscribedCount": 0,
+        "trackNumberUpdateTime": 1446884413425,
+        "adType": 0,
+        "name": "Hello,Adele",
+        "id": 124394335,
+        "shareCount": 0,
+        "commentCount": 0
+    },
+    "code": 200,
+    "privileges": [
+        {
+            "id": 35847388,
+            "fee": 0,
+            "payed": 0,
+            "st": 0,
+            "pl": 320000,
+            "dl": 320000,
+            "sp": 7,
+            "cp": 1,
+            "subp": 1,
+            "cs": false,
+            "maxbr": 999000,
+            "fl": 320000,
+            "toast": false,
+            "flag": 0
         }
-        ["ar"] => array(1) {
-          [0] => object(stdClass)#9 (2) {
-            ["id"] => int(46487)
-            ["name"] => string(5) "Adele"
-          }
-        }
-        ["al"] => object(stdClass)#8 (4) {
-          ["id"] => int(3377030)
-          ["name"] => string(5) "Hello"
-          ["pic_str"] => string(16) "3388694837506899"
-          ["pic"] => int(3388694837506899)
-        }
-        ["st"] => int(0)
-        ["cd"] => string(0) ""
-        ["no"] => int(1)
-        ["fee"] => int(0)
-        ["ftype"] => int(0)
-        ["rtype"] => int(0)
-        ["rurl"] => NULL
-        ["t"] => int(0)
-        ["v"] => int(11)
-        ["a"] => NULL
-        ["m"] => object(stdClass)#10 (4) {
-          ["br"] => int(160000)
-          ["fid"] => int(3294136840472685)
-          ["size"] => int(5911554)
-          ["vd"] => float(-2.95)
-        }
-        ["crbt"] => NULL
-        ["rtUrl"] => NULL
-        ["pst"] => int(0)
-        ["alia"] => array(0) {
-        }
-        ["pop"] => float(100)
-        ["rt"] => NULL
-        ["mst"] => int(9)
-        ["cp"] => int(390012)
-        ["mv"] => int(501053)
-        ["cf"] => string(0) ""
-        ["dt"] => int(295502)
-        ["h"] => object(stdClass)#11 (4) {
-          ["br"] => int(320000)
-          ["fid"] => int(3294136840472684)
-          ["size"] => int(11823063)
-          ["vd"] => float(-3.39)
-        }
-        ["l"] => object(stdClass)#12 (4) {
-          ["br"] => int(96000)
-          ["fid"] => int(3294136840472686)
-          ["size"] => int(3546950)
-          ["vd"] => float(-2.97)
-        }
-        ["name"] => string(5) "Hello"
-        ["id"] => int(35847388)
-      }
-    }
-    ["trackIds"] => array(1) {
-      [0] => object(stdClass)#13 (2) {
-        ["id"] => int(35847388)
-        ["v"] => int(11)
-      }
-    }
-    ["cloudTrackCount"] => int(0)
-    ["trackNumberUpdateTime"] => int(1446884413425)
-    ["adType"] => int(0)
-    ["status"] => int(0)
-    ["playCount"] => int(10)
-    ["updateTime"] => int(1446884413425)
-    ["userId"] => int(76696522)
-    ["trackCount"] => int(1)
-    ["commentThreadId"] => string(16) "A_PL_0_124394335"
-    ["coverImgId"] => int(3388694837506899)
-    ["specialType"] => int(0)
-    ["createTime"] => int(1446884412646)
-    ["highQuality"] => bool(false)
-    ["subscribedCount"] => int(0)
-    ["trackUpdateTime"] => int(1467984278182)
-    ["newImported"] => bool(false)
-    ["description"] => NULL
-    ["tags"] => array(0) {
-    }
-    ["name"] => string(11) "Hello,Adele"
-    ["id"] => int(124394335)
-    ["shareCount"] => int(0)
-    ["commentCount"] => int(0)
-  }
-  ["code"] => int(200)
-  ["privileges"] => array(1) {
-    [0] => object(stdClass)#15 (13) {
-      ["id"] => int(35847388)
-      ["fee"] => int(0)
-      ["payed"] => int(0)
-      ["st"] => int(0)
-      ["pl"] => int(320000)
-      ["dl"] => int(320000)
-      ["sp"] => int(7)
-      ["cp"] => int(1)
-      ["subp"] => int(1)
-      ["cs"] => bool(false)
-      ["maxbr"] => int(999000)
-      ["fl"] => int(320000)
-      ["toast"] => bool(false)
-    }
-  }
+    ]
 }
 ```
 
@@ -429,73 +442,90 @@ object(stdClass)#14 (3) {
 `POST http://music.163.com/weapi/v3/song/detail`
 
 #### 参数
- __c__: Json 格式字符串，格式如：`[{"id":3377030}]`  
+ __c__: Json 格式字符串，格式如：`[{"id":"35847388"}]`  
  __csrf_token__: 非关键操作，值可为空  
 
 #### 返回数据
 ```
-object(stdClass)#11 (2) {
-  ["songs"] => array(1) {
-    [0] => object(stdClass)#7 (29) {
-      ["rtUrls"] => array(0) {
-      }
-      ["ar"] => array(1) {
-        [0] => object(stdClass)#6 (2) {
-          ["id"] => int(46487)
-          ["name"] => string(5) "Adele"
+{
+    "songs": [
+        {
+            "rtUrls": [],
+            "ar": [
+                {
+                    "id": 46487,
+                    "name": "Adele"
+                }
+            ],
+            "al": {
+                "id": 3377030,
+                "name": "Hello",
+                "pic_str": "3388694837506899",
+                "pic": 3388694837506899
+            },
+            "st": 0,
+            "cd": "",
+            "no": 1,
+            "djId": 0,
+            "fee": 0,
+            "ftype": 0,
+            "rtype": 0,
+            "rurl": null,
+            "t": 0,
+            "a": null,
+            "m": {
+                "br": 160000,
+                "fid": 3294136840472685,
+                "size": 5911554,
+                "vd": -2.95
+            },
+            "v": 11,
+            "dt": 295502,
+            "h": {
+                "br": 320000,
+                "fid": 3294136840472684,
+                "size": 11823063,
+                "vd": -3.39
+            },
+            "l": {
+                "br": 96000,
+                "fid": 3294136840472686,
+                "size": 3546950,
+                "vd": -2.97
+            },
+            "crbt": null,
+            "rtUrl": null,
+            "pst": 0,
+            "alia": [],
+            "pop": 100,
+            "rt": null,
+            "mst": 9,
+            "cp": 390012,
+            "mv": 501053,
+            "cf": "",
+            "name": "Hello",
+            "id": 35847388
         }
-      }
-      ["al"] => object(stdClass)#5 (4) {
-        ["id"] => int(3377030)
-        ["name"] => string(5) "Hello"
-        ["pic_str"] => string(16) "3388694837506899"
-        ["pic"] => int(3388694837506899)
-      }
-      ["st"] => int(0)
-      ["ftype"] => int(0)
-      ["rtype"] => int(0)
-      ["rurl"] => NULL
-      ["t"] => int(0)
-      ["v"] => int(11)
-      ["no"] => int(1)
-      ["pst"] => int(0)
-      ["alia"] => array(0) {
-      }
-      ["pop"] => float(100)
-      ["rt"] => NULL
-      ["mst"] => int(9)
-      ["cp"] => int(390012)
-      ["mv"] => int(501053)
-      ["cf"] => string(0) ""
-      ["dt"] => int(295502)
-      ["h"] => object(stdClass)#9 (4) {
-        ["br"] => int(320000)
-        ["fid"] => int(3294136840472684)
-        ["size"] => int(11823063)
-        ["vd"] => float(-3.39)
-      }
-      ["l"] => object(stdClass)#8 (4) {
-        ["br"] => int(96000)
-        ["fid"] => int(3294136840472686)
-        ["size"] => int(3546950)
-        ["vd"] => float(-2.97)
-      }
-      ["a"] => NULL
-      ["m"] => object(stdClass)#10 (4) {
-        ["br"] => int(160000)
-        ["fid"] => int(3294136840472685)
-        ["size"] => int(5911554)
-        ["vd"] => float(-2.95)
-      }
-      ["fee"] => int(0)
-      ["cd"] => string(0) ""
-      ["crbt"] => NULL
-      ["rtUrl"] => NULL
-      ["name"] => string(5) "Hello"
-      ["id"] => int(35847388)
-    }
-  }
-  ["code"] => int(200)
+    ],
+    "privileges": [
+        {
+            "id": 35847388,
+            "fee": 0,
+            "payed": 0,
+            "st": 0,
+            "pl": 320000,
+            "dl": 320000,
+            "sp": 7,
+            "cp": 1,
+            "subp": 1,
+            "cs": false,
+            "maxbr": 999000,
+            "fl": 320000,
+            "toast": false,
+            "flag": 0
+        }
+    ],
+    "code": 200
 }
 ```
 
@@ -509,26 +539,26 @@ object(stdClass)#11 (2) {
 
 #### 返回数据
 ```
-object(stdClass)#6 (2) {
-  ["data"] => array(1) {
-    [0] => object(stdClass)#7 (14) {
-      ["id"] => int(35847388)
-      ["url"] => string(130) "http://m8.music.126.net/20160711164257/ead9b97be441c8841dec2f624652bc1c/ymusic/a3bc/b02c/b25b/7a1f79bb4c732d4bd2a2ab967c2bb7d1.mp3"
-      ["br"] => int(320000)
-      ["size"] => int(11823063)
-      ["md5"] => string(32) "7a1f79bb4c732d4bd2a2ab967c2bb7d1"
-      ["code"] => int(200)
-      ["expi"] => int(1200)
-      ["type"] => string(3) "mp3"
-      ["gain"] => float(-3.38)
-      ["fee"] => int(0)
-      ["uf"] => NULL
-      ["payed"] => int(0)
-      ["flag"] => int(0)
-      ["canExtend"] => bool(false)
-    }
-  }
-  ["code"] => int(200)
+{
+    "data": [
+        {
+            "id": 35847388,
+            "url": "http://m8.music.126.net/20160922184157/d7544ebef6691ad36de6f4d85f035a11/ymusic/a3bc/b02c/b25b/7a1f79bb4c732d4bd2a2ab967c2bb7d1.mp3",
+            "br": 320000,
+            "size": 11823063,
+            "md5": "7a1f79bb4c732d4bd2a2ab967c2bb7d1",
+            "code": 200,
+            "expi": 1200,
+            "type": "mp3",
+            "gain": -3.38,
+            "fee": 0,
+            "uf": null,
+            "payed": 0,
+            "flag": 0,
+            "canExtend": false
+        }
+    ],
+    "code": 200
 }
 ```
 
