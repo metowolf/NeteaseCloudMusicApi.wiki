@@ -16,6 +16,6 @@
 
 
 ```
-enkey:c28ehnekcid88neh
+key:653832636b656e683864696368656e38
 md5:nobody{$URL}use{$POST}md5forencrypt
 ```
